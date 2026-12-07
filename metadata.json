@@ -1,0 +1,8 @@
+{
+  "name": "Remix SIMPA Merdeka — Sistem Perangkat Ajar SMA/SMK",
+  "description": "Aplikasi perangkat ajar otomatis Kurikulum Merdeka jenjang SMA/SMK semua kelas dan mata pelajaran umum: Modul Ajar \u0026 9 Lampiran, CP \u0026 ATP, KKTP, Kaldik, Minggu Efektif, Absensi, Rekap Nilai, Kisi-kisi \u0026 Soal Sumatif Literasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
